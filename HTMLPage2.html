@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея Десертів</title>
+    <link rel="stylesheet" href="task01.css">
+</head>
+<body>
+
+    <header>
+        <h1>Десерти <span>&</span> Торти</h1>
+    </header>
+
+    <!-- ===== ФІЛЬТРИ ===== -->
+    <section class="filters">
+        <input type="radio" name="type" id="all" checked>
+        <label for="all">Усі</label>
+
+        <input type="radio" name="type" id="cake">
+        <label for="cake">Торти</label>
+
+        <input type="radio" name="type" id="cupcake">
+        <label for="cupcake">Кекси</label>
+
+        <input type="radio" name="type" id="dessert">
+        <label for="dessert">Десерти</label>
+    </section>
+
+    <!-- ===== ГАЛЕРЕЯ ===== -->
+    <section class="gallery">
+
+        <div class="card cake">
+            <img src="https://cdn.metro-online.com/-/media/Project/MCW/UA_Metro/1_2.jpg" alt="Шоколадний торт">
+            <div class="recipe">
+                <h3>Шоколадний торт</h3>
+                <p>
+                    <strong>Основа:</strong> шоколадний бісквіт<br>
+                    <strong>Крем:</strong> вершковий крем-чіз<br>
+                    <strong>Приготування:</strong> випікати коржі 30 хв, змастити кремом.
+                </p>
+            </div>
+        </div>
+
+        <div class="card cupcake">
+            <img src="https://images.unian.net/photos/2021_08/thumb_files/400_0_1628256946-4103.jpg" alt="Морквяний кекс">
+            <div class="recipe">
+                <h3>Морквяний кекс</h3>
+                <p>
+                    <strong>Інгредієнти:</strong> морква, яйця, борошно, горіхи<br>
+                    <strong>Особливість:</strong> ніжний і ароматний<br>
+                    <strong>Випікання:</strong> 45 хв при 180°C
+                </p>
+            </div>
+        </div>
+
+        <div class="card cake">
+            <img src="https://smakplus.com/wp-content/uploads/00244-panna-cotta/03panna-cotta06.JPG" alt="Фісташковий торт">
+            <div class="recipe">
+                <h3>Фісташковий торт</h3>
+                <p>
+                    <strong>Основа:</strong> бісквіт з фісташковою пастою<br>
+                    <strong>Начинка:</strong> крем-чіз та полуниця<br>
+                    <strong>Подача:</strong> охолодженим
+                </p>
+            </div>
+        </div>
+
+        <div class="card dessert">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Classic_Italian_Tiramisu-3_(29989504485).jpg" alt="Тірамісу">
+            <div class="recipe">
+                <h3>Тірамісу</h3>
+                <p>
+                    <strong>Основа:</strong> савоярді<br>
+                    <strong>Крем:</strong> маскарпоне + кава<br>
+                    <strong>Без випікання</strong>
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+
+</body>
+</html>
